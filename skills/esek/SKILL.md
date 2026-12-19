@@ -37,6 +37,10 @@ When the owner tells you how Esek should behave from now on, save it as the Esek
 
 The `sales_calls_*` tools run through `run_esek_change` and `run_esek_read`. For anything else, find the setting with `find_esek_actions`. To answer "what did I tell you about X", read these settings, not earlier chat.
 
+## How calls open
+
+By default, Esek identifies itself as an AI assistant calling on the business’s behalf at the start of calls to US numbers. It identifies itself as AI whenever asked in any market.
+
 ## Anything else
 
 Search with `find_esek_actions`, then use `run_esek_read` or `run_esek_change`.

@@ -1,7 +1,7 @@
 {
   "name": "esek",
   "displayName": "Esek",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run your service business from Claude with Esek: today's brief, what needs you, calls, inbox, bookings, customers and standing instructions, with your approval on every consequential change.",
   "author": { "name": "Esek", "url": "https://esek.io" },
   "homepage": "https://esek.io",

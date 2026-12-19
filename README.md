@@ -17,6 +17,7 @@ Run this command in Claude Code 2.1.275 or later.
 - "What needs me today?" Claude can check in on a schedule, for example every morning, and tell you only what changed.
 - "Move Dana's 3pm to tomorrow." Claude prepares the change, shows it to you and waits for your yes before anything moves or a customer hears about it.
 - Recurring instructions you give Claude are saved in Esek, where you can read or change them.
+- By default, Esek identifies itself as an AI assistant calling on the business’s behalf at the start of calls to US numbers. It identifies itself as AI whenever asked in any market.
 
 ## What the plugin connects to
 
