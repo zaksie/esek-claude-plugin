@@ -1,0 +1,15 @@
+{
+  "name": "esek",
+  "displayName": "Esek",
+  "version": "1.0.1",
+  "description": "Run your service business from Claude with Esek: today's brief, what needs you, calls, inbox, bookings, customers and standing instructions, with your approval on every consequential change.",
+  "author": { "name": "Esek", "url": "https://esek.io" },
+  "homepage": "https://esek.io",
+  "license": "UNLICENSED",
+  "keywords": ["AI secretary", "phone answering", "WhatsApp", "bookings", "small business"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://esek.io",
+  "supportUrl": "https://esek.io/claude-support.html",
+  "privacyPolicyUrl": "https://esek.io/privacy-policy.html",
+  "termsOfServiceUrl": "https://esek.io/terms.html"
+}

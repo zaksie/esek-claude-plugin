@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esek": {
+      "type": "http",
+      "url": "https://esek.io/api/mcp"
+    }
+  }
+}

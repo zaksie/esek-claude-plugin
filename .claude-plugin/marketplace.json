@@ -1,0 +1,8 @@
+{
+  "name": "esek",
+  "owner": { "name": "Esek" },
+  "metadata": { "description": "Connect Claude to Esek to check your inbox, manage bookings and review what needs your attention." },
+  "plugins": [
+    { "name": "esek", "source": "./" }
+  ]
+}
